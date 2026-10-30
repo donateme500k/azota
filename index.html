@@ -109,7 +109,7 @@ function bar(title,back,right){const h=el("header"),i=el("div","bar"),b=el("butt
 function rw(icn,l,v){const r=el("div","rw");r.append(ic(icn),el("span","l",l));r.append(v instanceof Node?v:el("b",0,v));return r}
 function render(){const a=$("app");a.replaceChildren();({home,exam,result,review})[view](a)}
 
-function home(a){const h=S.hist[0];a.append(bar("Đề thi",()=>{},null));a.firstChild.querySelector(".ib").style.visibility="hidden";
+function home(a){const h=S.hist[0];a.append(bar("Đăng Khoa Đẹp Trai",()=>{},null));a.firstChild.querySelector(".ib").style.visibility="hidden";
  const m=el("main"),c=el("div","card hero"),l=el("div");
  l.append(el("span","pill "+(h?"d":"n"),h?"Đã thi":"Chưa thi"),el("h2",0,TITLE),el("p","mut","Sinh học 12 · Năm học 2026–2027"));c.append(l);
  if(h){const s=el("div","sc");s.append(el("b",0,fs(h.s)),el("small",0,"/ 10 điểm"),el("span",0,"Điểm lượt làm cuối"));c.append(s)}
